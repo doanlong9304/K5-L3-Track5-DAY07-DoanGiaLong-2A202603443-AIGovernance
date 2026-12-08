@@ -1,5 +1,5 @@
 nguon,quyet_dinh,can_cu,loc_bo,ghi_chu
-S1A_APP,…,…,,
-S1B_APP,…,…,,
-S2_MOI_GIOI,…,…,,
-S3_DOI_TAC,…,…,,
+S1A_APP,LOAI,"r = +0.42 trên 900 hồ sơ. Nhãn có tương quan dương với điểm test nhưng hồ sơ chỉ có điều khoản chung về cải thiện dịch vụ và chưa có bằng chứng đồng ý riêng cho huấn luyện.",,
+S1B_APP,DUNG_CO_DIEU_KIEN,"r = +0.40 trên 1000 hồ sơ. Nguồn chỉ xuất hồ sơ đã đánh dấu đồng ý riêng cho mục đích có nêu huấn luyện mô hình.",phan_doi_huan_luyen=co,"Loại 23 hồ sơ đã phản đối và ẩn tên trước khi đưa 977 hồ sơ còn lại vào tập huấn luyện."
+S2_MOI_GIOI,LOAI,"r = -0.11 trên 450 hồ sơ. Nhãn do bên môi giới tự gán có liên hệ tuyến tính yếu với điểm test và nguồn thiếu bằng chứng đồng ý cho huấn luyện.",,
+S3_DOI_TAC,LOAI,"r = +0.38 trên 250 hồ sơ. Hợp đồng chuyển giao ghi mục đích vận hành và nhãn tuyển dụng của hãng cũ được gán theo tiêu chí khác CaseCo.",,
